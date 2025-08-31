@@ -1,0 +1,14 @@
+###
+
+GET http://localhost:3000/faculties
+
+### Test GET Request
+GET http://localhost:3000/
+
+### Test Faculty Request
+POST http://localhost:3000/faculty
+Content-Type: application/json
+
+{
+    "empCode": "00ADM011"
+}
